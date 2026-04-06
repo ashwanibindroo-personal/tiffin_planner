@@ -1,0 +1,13 @@
+# Node dependencies
+node_modules/
+
+# Captured frames (raw PNG files used to generate the MP4)
+_frames/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

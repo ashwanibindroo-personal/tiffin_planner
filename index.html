@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiffin Planner – 15-Day Dinner Menu</title>
+  <meta name="description" content="Smart 15-day dinner menu planner for your tiffin business. Get 2–3 unique meal options every day with zero repeats." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── Header ─── -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🍱</span>
+        <div>
+          <h1 class="logo-title">Tiffin Planner</h1>
+          <p class="logo-sub">Smart Dinner Menu Generator</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btn-regenerate" class="btn btn-outline" title="Generate new 15-day plan">
+          🔀 New Plan
+        </button>
+        <button id="btn-print" class="btn btn-primary" title="Print / Save plan">
+          🖨️ Print
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── Hero Banner ─── -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-badge">✨ Zero Repeats for 15 Days</p>
+      <h2 class="hero-heading">Your Dinner Menu,<br/>Planned Effortlessly</h2>
+      <p class="hero-desc">Every day gets <strong>2–3 curated meal combos</strong> — each with a Rice dish, Dal, 6 Chapatis &amp; a Vegetable side.</p>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" id="stat-days">15</span><span class="stat-label">Days</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" id="stat-combos">—</span><span class="stat-label">Combos</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">0</span><span class="stat-label">Repeats</span></div>
+    </div>
+  </section>
+
+  <!-- ─── Legend ─── -->
+  <div class="legend-bar">
+    <span class="legend-item"><span class="legend-dot rice"></span>Rice Preparation</span>
+    <span class="legend-item"><span class="legend-dot dal"></span>Dal</span>
+    <span class="legend-item"><span class="legend-dot chapati"></span>6 Chapatis</span>
+    <span class="legend-item"><span class="legend-dot veg"></span>Vegetable</span>
+  </div>
+
+  <!-- ─── Calendar Grid ─── -->
+  <main class="calendar" id="calendar">
+    <!-- JS fills this in -->
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <p>Made with ❤️ for your tiffin business &nbsp;|&nbsp; Plan refreshes every time you click <strong>New Plan</strong></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
